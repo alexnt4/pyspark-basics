@@ -1,0 +1,3 @@
+As noted in the previous chapter, Spark computations are expressed as operations. These operations are then converted into low-level RDD-based bytecode as tasks, which are distributed to Spark’s executors for execution.
+
+Let’s look at a short example where we read in a text file as a DataFrame, show a sample of the strings read, and count the total number of lines in the file. This simple example illustrates the use of the high-level Structured APIs, which we will cover in the next chapter. The show(10, false) operation on the DataFrame only displays the first 10 lines without truncating; by default the truncate Boolean flag is true. Here’s what :this looks like in the Scala shell:
